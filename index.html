@@ -59,7 +59,7 @@
   /* the four places, coloured as on the game's home screen */
   --fresh:#8fe07f;  --fresh-ground:#0c3b31; --fresh-deep:#04181b;
   --reef:#bf93ff;   --reef-ground:#2b1858;  --reef-deep:#0c0a24;  --reef-ink:#1d0c3a;
-  --shop:#ffa857;   --shop-ground:#41230d;  --shop-deep:#140b07;  --shop-ink:#3a1a00;
+  --pond:#d4ea55;   --pond-ink:#283000;
   --blue:#74d0ff;
   --caustic:none;           /* filled in by script with a drawn caustic texture */
   /* type */
@@ -245,7 +245,7 @@ a{color:inherit}
 .lv.big .star{width:64px;height:64px}
 .lv.big .star b{font-size:1.3rem}
 .lv.reef strong{color:var(--reef)}
-.lv.shop strong{color:var(--shop)}
+.lv.pond strong{color:var(--pond)}
 .lv.finale{margin-top:40px}
 .lv.finale::before{content:"";position:absolute;left:41px;top:-44px;height:44px;width:2px;background:repeating-linear-gradient(180deg,var(--abyss) 0 6px,transparent 6px 12px)}
 .lv.finale .star{width:84px;height:84px}
@@ -254,7 +254,7 @@ a{color:inherit}
 .lv.finale strong{color:var(--blue);font:800 clamp(1.9rem,4vw,2.6rem)/1 var(--display);font-stretch:75%;letter-spacing:-.01em}
 .tag{display:inline-block;margin-left:8px;vertical-align:.18em;font:600 .8rem/1 var(--ui);letter-spacing:.01em;padding:5px 10px 6px;border-radius:999px;white-space:nowrap}
 .lv.reef .tag{background:var(--reef);color:var(--reef-ink)}
-.lv.shop .tag{background:var(--shop);color:var(--shop-ink)}
+.lv.pond .tag{background:var(--pond);color:var(--pond-ink)}
 .lv.finale .tag{background:var(--gold);color:var(--gold-ink)}
 .lv.beyond{margin-top:36px}
 .beyond::before{content:"";position:absolute;left:41px;top:-40px;height:40px;width:2px;background:repeating-linear-gradient(180deg,var(--gold) 0 6px,transparent 6px 12px);opacity:.6}
@@ -485,7 +485,7 @@ a{color:inherit}
 /* ---------- 4. the places: a hand of three phones. Tap one at the back to bring it to the front. ---------- */
 .places{position:relative;overflow-x:clip;padding-block:clamp(48px,7vw,110px);--glow:rgba(143,224,127,.16)}
 .places[data-place="reef"]{--glow:rgba(191,147,255,.2)}
-.places[data-place="shop"]{--glow:rgba(255,168,87,.17)}
+.places[data-place="pond"]{--glow:rgba(212,234,85,.15)}
 .places::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 42% at 50% 60%,var(--glow),transparent 72%);transition:opacity .6s}
 .places-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center}
 .places-head{display:flex;flex-direction:column;gap:14px}
@@ -503,7 +503,7 @@ a{color:inherit}
 .place-copies{display:grid}
 .place-copy{grid-area:1/1;display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
 .place-copy[data-off]{visibility:hidden}
-.place-copy.fresh{--accent:var(--fresh)}.place-copy.reef{--accent:var(--reef)}.place-copy.shop{--accent:var(--shop)}
+.place-copy.fresh{--accent:var(--fresh)}.place-copy.reef{--accent:var(--reef)}.place-copy.pond{--accent:var(--pond)}
 .place-copy h3{font-size:clamp(2.4rem,9vw,4.8rem);color:var(--accent)}
 .place-copy>p:last-child{max-width:44ch;color:var(--mist)}
 .when{display:flex;align-items:center;gap:10px;font:600 1rem/1 var(--ui);color:var(--foam)}
@@ -641,7 +641,7 @@ a{color:inherit}
   <div class="hero-inner wrap">
     <div class="hero-copy">
       <h1 class="logo"><img src="img/logo.webp" alt="Tankscaper" width="640" height="263" fetchpriority="high" decoding="async"></h1>
-      <p class="hook display"><span>Start with one old tank.</span> <span>Build up to a whale.</span></p>
+      <p class="hook display"><span>Start with one old tank.</span> <span>Build up to a whale shark.</span></p>
       <p class="kind">A 3D aquarium tycoon game for iPhone and Android.</p>
       <ul class="tags" aria-label="Where to get it">
         <li class="ptag"><span class="ptag-price">Free</span><span class="ptag-where"><b>App Store</b><small>coming soon</small></span></li>
@@ -711,7 +711,7 @@ a{color:inherit}
         </div>
       </div>
       <figure class="beat-phone">
-        <div class="phone"><div class="screens"><img class="show" src="img/ui-build.webp" srcset="img/ui-build-600.webp 600w, img/ui-build.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The scaping screen: a planted 90 cm tank with the catalogue of rocks, wood and plants open under it" data-name="Scaping a 90&nbsp;cm tank" width="900" height="1950" fetchpriority="low" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoMABoAPt1cpkyopSOiMAgBEBuJYgCdACPtClorMvqLszHIAP7jYVnGtZDAaCgaoPJEGkb6Ri1WczsiwfiAcuwBg43bG0r94P3CvY0x0Rc2vkSQ2OvPUUC/QnUsjnB1T/2+0UncNjFdR202KIxCFWpVgO/KHUfLsNsJ0429955I03cSxQAX8RnvYBIAAA==) center/cover"><img src="img/ui-name.webp" srcset="img/ui-name-600.webp 600w, img/ui-name.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="Following a guppy in the game: its card shows the name it has been given, Biscuit, above its care notes" data-name="Naming a fish" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoMABoAPt1cpkyopSOiMAgBEBuJbACdMoADY1lmbmnwGvCltj68EAD+3aE0mR23IWYTlsgwBLk3HZEQii5L6/9OPhSULnbM2tptZDjcZ9YJFhSbIHiyOdFXciAAZcXEvND43q6V+T/X26tT2sMVB+tfRF1fW9FvoKexe9vhaIr7u27lNRK8Cc56E3J+2dv9mqcAAA==) center/cover"><img src="img/ui-goals.webp" srcset="img/ui-goals-600.webp 600w, img/ui-goals.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="Today's goals in the game: the daily streak, today's order from Bruno the baker and the goals under it" data-name="Today's goals and today's order" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoMABoAPt1apkyopSOiMAgBEBuJZgCdMoLT/ujAJEUbP7hhLLle+gAA/uRQFt8zcuJkGH34m6vbwBGuwxkXfG32Kmgci5Z3SXlMgEw8/BtgAse0XKSRG8FqxHLY0XHGhx3V+LwAGk5F8oGwRWeyOgj0Ncq+rMDvSHyYBSrNGoagtMAA) center/cover"></div></div>
+        <div class="phone"><div class="screens"><img class="show" src="img/ui-build.webp" srcset="img/ui-build-600.webp 600w, img/ui-build.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The scaping screen: a planted 90 cm tank with angelfish, and the tray of rocks open under it" data-name="Scaping a 90&nbsp;cm tank" width="900" height="1950" fetchpriority="low" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACQBACdASoMABoAPrVInkmnJCKhMAgA4BaJZACdAYw67LFlqyPDpoVypEa0mAAA4Z1tkQzMumrB9VSn6+aH4cgKrlq8MhP+wY3our8+Q7eIKy0KeuDgPxqPcWYI3a+IAhO4Lj0o0ADz/R1yCvoOdlsOvxLM2qH7FodS3B2f/AhpUyhHy76FfV8EaJ7SrGgvyO2eff4GF+Bj5rZyCK9jjp4P2eET0KRp9fZ/0uIyaxXLiA8vAAA=) center/cover"><img src="img/ui-name.webp" srcset="img/ui-name-600.webp 600w, img/ui-name.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="Following a betta in the game: its card shows the name it has been given, Biscuit, above its care notes" data-name="Naming a fish" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBACdASoMABoAPrVKn0onJCKhsAgA4BaJbACdMoGvqgPhlU1ZPbsH6977jgAA/pqWBfxN/nePVyPWhZxNkQbwP2yf+cyhuSGQC9jtWoZ8eAgJwwXRhQpScEioGCz16VSO5y7V/aLToIZiibCaziax0K49XQEKdeqMNLbJWvaLWQy/pT+all5l2kdmZrogotzcNq9wAotazWTdp0KQ0sXTTakx3eJF/qOnskr5Fkz341dPci+UPn7aP/S/s735gU/hGcz/4Hxh1h2y/WuYoU23jjGwAA==) center/cover"><img src="img/ui-goals.webp" srcset="img/ui-goals-600.webp 600w, img/ui-goals.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="Today's goals in the game: the daily streak, today's order from Mr Petrov and the goals under it" data-name="Today's goals and today's order" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBACdASoMABoAPrVIn0onJCKhsAgA4BaJagCdMoRwACkpNCLY4s8U4HgA/LN1X2LYGXd5qY/G6eOURWyLkJBchZYRYjG+cnN3vnL8zaj8YtwXS6JpcDpE6VoNyohgiAnKiFlWJTIGWsSpAEf6cxjSmPzBxa7fWmDkrhmbnrg+ZHB9ujlnYnL2/8VnYMbvq/f9GiKMaVafiO/7NPibWi1GOAA=) center/cover"></div></div>
         <figcaption class="screen-name" id="screen-name">Scaping a 90&nbsp;cm tank</figcaption>
       </figure>
     </div>
@@ -724,9 +724,9 @@ a{color:inherit}
         <p>Each one starts its own way, and Aunt Marina guides you through the story. The fourth, The Big Blue, is further down.</p>
       </header>
       <div class="fan" role="tablist" aria-label="Places">
-        <button type="button" role="tab" class="fan-card" data-place="fresh" id="t-fresh" aria-selected="true" aria-controls="c-fresh" aria-label="Freshwater Room"><span class="phone"><img src="img/shot-fresh.webp" srcset="img/shot-fresh-600.webp 600w, img/shot-fresh.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The fish room: planted tanks along a green fluted wall under framed fish prints, with coins waiting above each and a sofa and coffee table in front" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBQCdASoMABoAPt1apkyopSOiMAgBEBuJaAC7MoHgA5/8Ww6yXz6fqywUKa9MIGgAAP7u7H1chiSBGjznMiFJg4B6c8+IUmxMGKwsayD6QFxOyju9nJkUTurow63IitHkl6KFoxiEPgMxoSGc1hgZA3UHyncnp77YcTv4nuF0EDpKBvi1+VGOO0Og16lBtd+gXUeGn+n8GQEpMGbgQXpnwBsU8GqqzRKueItgAAA=) center/cover"></span></button>
-        <button type="button" role="tab" class="fan-card" data-place="reef" id="t-reef" aria-selected="false" aria-controls="c-reef" aria-label="Reef Room" tabindex="-1"><span class="phone"><img src="img/shot-reef.webp" srcset="img/shot-reef-600.webp 600w, img/shot-reef.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The reef room: reef tanks along a blue striped wall under jellyfish and eel prints, with a sofa and a table of test kits in front" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoMABoAPt1cpkyopSOiMAgBEBuJaACdEf/i2RWa4cDhO0+JWr8vigAA/vGDQrlstd1PYd2LcuQ8D0ONw8jMmHgkcX5li11pHopK+w+uE6+vuV4YFon2ehF8QbaKL8YeR3J+z0jiqIzgyro+KW/2Puh4PYwSxy8f5braC+VR572+IIf7LfLs5sdFH4PzZKvt/2+pv8Zu8FocPR2jc5X/MfU8UUDOIsC3DERxrZp7judnSmEwxYT+U9LsU9AAAA==) center/cover"></span></button>
-        <button type="button" role="tab" class="fan-card" data-place="shop" id="t-shop" aria-selected="false" aria-controls="c-shop" aria-label="Fish Shop" tabindex="-1"><span class="phone"><img src="img/shot-shop.webp" srcset="img/shot-shop-600.webp 600w, img/shot-shop.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The fish shop seen from above: walls of stocked tanks, the freshwater and reef exotics tanks, two regulars browsing and the shopkeeper at the counter" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoMABoAPt1cp0yopSOiMAgBEBuJQBOmUAS24y//sg7JDajlrkHbqMAA/unZQHig5RZ6xlWNyUPLbo8mhlpU3cLN0VwisPBMfiMwNooJiHsuaGnj+Z36AK4JA1+NOBp4jxhEJg9LCkJ5SsOIYgQh3/kXUQ+096CctN3e7IDeJxFuM1wxzvFnQrQHdviwKCTnqf/rcq0n9HT0icoVyP0OwQAA) center/cover"></span></button>
+        <button type="button" role="tab" class="fan-card" data-place="fresh" id="t-fresh" aria-selected="true" aria-controls="c-fresh" aria-label="Freshwater Room"><span class="phone"><img src="img/shot-fresh.webp" srcset="img/shot-fresh-600.webp 600w, img/shot-fresh.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The freshwater room: planted tanks on grey cabinets along a green fluted wall, under framed fish prints" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABQBQCdASoMABoAPrVKn0onJCKhsAgA4BaJbACdMoR4G8AVwm361izVJOLauq4hRE+zp4AA/petrcg/27Kt3hpv4Vys1j3Gdzk0SXUnYjB+IQ1ZxM93pNpukvq7NKx0H81NaxCI+RDweR+F7zGHlf5oXS5Z/72Ol04dawEKCs0V/R3gr1yDEk4vXF7JRVh2eoi+uVw+rBEjBWb8UCO5pLHCJishrEjvkEN9YVUe6XqtlqivBnljv+newm2lrdx7pc/01yR/n39Dkz+Tfzaaw7gA) center/cover"></span></button>
+        <button type="button" role="tab" class="fan-card" data-place="reef" id="t-reef" aria-selected="false" aria-controls="c-reef" aria-label="Reef Room" tabindex="-1"><span class="phone"><img src="img/shot-reef.webp" srcset="img/shot-reef-600.webp 600w, img/shot-reef.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The reef room: reef tanks full of colourful corals on cream cabinets along a blue fluted wall, under framed jellyfish and eel prints, with coins waiting above each" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAQBQCdASoMABoAPrVInkmnJCKhMAgA4BaJbACdMoMYJngFsMMj5ZtVzs1FqnSJydkgAM4oIIhxrfNpZBqpSJdivgsGp4olGq7lM5Ld8CkfGHEnfq0OYgSLCVv10jpNGeLpW7mZkNHpm2kBnP5HG7FZw4iHbW0m3IheZwX252Z6+aiH9+ZYVA7uLjBQ4EkxtDzjbrJpqcuao/glymp/D6b3OG4qpr3NLQcTEtNauJNQpb6ZwflJIJhgoVT5v+kcHMCWDWhOZzch5+ROvAfJ77l79/Cp/51ey6cuX/1N/8j/uZwA) center/cover"></span></button>
+        <button type="button" role="tab" class="fan-card" data-place="pond" id="t-pond" aria-selected="false" aria-controls="c-pond" aria-label="Ponds" tabindex="-1"><span class="phone"><img src="img/shot-pond.webp" srcset="img/shot-pond-600.webp 600w, img/shot-pond.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="Aunt Marina's billabong, cleaned up: a sandstone waterfall runs into clear water with water lilies, a pair of black ducks and native fish" width="900" height="1950" loading="lazy" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoMABoAPrVMnkmnJKKhMAgA4BaJbACdIExDFrT8LWinWBwruwc9PAAA4eoF0lZa4ZLwmjyePcbNwtLG856y56Z5m+Qb2wmA0EHYFoXIOPksF9cf2KW+zyWaNE37Q709SKJusv+17WVeyoxU8ymSt9arWUci8niJ2/f8udvYtujIP3xZi3M+1ZqukUZEWHGe7o69ngJLFvVpgFohGIP/mjYf3wbco7/iAAA=) center/cover"></span></button>
       </div>
       <div class="place-copies">
         <article class="place-copy fresh" role="tabpanel" id="c-fresh" aria-labelledby="t-fresh">
@@ -739,10 +739,10 @@ a{color:inherit}
           <h3 class="display">Reef Room</h3>
           <p>It starts as a run-down garage. Clear it out and make it over, with a water station for water changes. Then come the corals, clownfish, tangs, anemones and the shrimp that clean them.</p>
         </article>
-        <article class="place-copy shop" role="tabpanel" id="c-shop" aria-labelledby="t-shop" data-off>
+        <article class="place-copy pond" role="tabpanel" id="c-pond" aria-labelledby="t-pond" data-off>
           <p class="when"><span class="lvstar" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#star"/></svg><b>7</b></span>Opens at level 7</p>
-          <h3 class="display">Fish Shop</h3>
-          <p>Tidy it up, lay new floors and paint the walls. Then fill it with display tanks while customers come in, browse and buy. Your regulars wear name tags, point at the fish they like and say what they think.</p>
+          <h3 class="display">Ponds</h3>
+          <p>It starts with the billabong out the back of Aunt Marina's place. Pull out the junk and the weed, fix the pump so the waterfall runs, and put the native fish back. Then the yard fills up: a koi pond, a frog bog, a lily pool and an old clawfoot bath.</p>
         </article>
       </div>
     </div>
@@ -799,11 +799,12 @@ a{color:inherit}
             <div>
               <h3>The animals</h3>
               <ul>
-                <li>Humpback whale</li>
                 <li>Whale shark</li>
-                <li>Sharks</li>
+                <li>Great white, tiger and hammerhead sharks</li>
                 <li>Manta rays</li>
                 <li>Dolphins</li>
+                <li>Sea turtles</li>
+                <li>Ocean sunfish</li>
               </ul>
             </div>
             <div>
@@ -814,13 +815,14 @@ a{color:inherit}
                 <li>Touch pool</li>
                 <li>Jellyfish gallery</li>
                 <li>Kelp forest</li>
+                <li>Kids' bubble window</li>
               </ul>
             </div>
           </div>
-          <p class="bb-floor rise">And the sea floor is yours to scape.</p>
+          <p class="bb-floor rise">And the sea floor is yours to scape, from rock and coral heads to reef walls and an old wreck.</p>
         </div>
         <figure class="bb-phone">
-          <div class="phone"><img src="img/shot-blue.webp" srcset="img/shot-blue-600.webp 600w, img/shot-blue.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The Big Blue: a humpback whale diving past a manta ray and a school of red snapper, over a shipwreck and a treasure chest, with visitors at the glass" width="900" height="1950" fetchpriority="low" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoMABoAPt1cpkyopSOiMAgBEBuJaACdMoR4GdC42n0//jF4YoG74OQbgAD9lpZJIThkmudJORoXCDZt83FbnhvRDDsc2u3nZLGM35rht5RlOu3K1Z+a0aZl9xbe8OuLkmH780dcvLDydTwoYzS+Pa0nbXDhkgWdpgc4Pa5cybPJhoUiidIchTdipZ8Q6Lk62Iyu+I5GHsSVHcOstLyPUpV36iRR4vkxF2Xwg1tmdo5AAA==) center/cover"></div>
+          <div class="phone"><img src="img/shot-blue.webp" srcset="img/shot-blue-600.webp 600w, img/shot-blue.webp 900w" sizes="(max-width: 899px) 76vw, 340px" alt="The Big Blue: a manta ray and a whale shark glide over dolphins, an eagle ray and a school of fish, above a sandy floor with coral heads and a rock pinnacle" width="900" height="1950" fetchpriority="low" decoding="async" style="background:#0a3250 url(data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoMABoAPrVKoEonJCMhsAgA4BaJZgCdMoRwACnKRqENQGfjz+hhHXgA/ofXO4Tit2CpIpJVM9GAJ7kMK5mPFS4IUNbkQj9rsEKA1CyvH0LWJVv39eJPKn3y/BFtalXwyxB2Rqi4OhQsWPA/bMqrnG/wUs79vD2+V5U505man+FkF/1Fvsvp84143SDj1yTtAueqH4sYGCDdKrAt+e6BIex/0Oj+V7CgAAA=) center/cover"></div>
         </figure>
       </div>
     </div>
@@ -840,8 +842,12 @@ a{color:inherit}
         <li class="lv"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>4</b></span><p><strong>120&nbsp;cm tank</strong></p></li>
         <li class="lv"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>5</b></span><p><strong>The Giant 300</strong>, the tank for exotics</p></li>
         <li class="lv"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>6</b></span><p><strong>150 × 50 × 55&nbsp;cm tank</strong></p></li>
-        <li class="lv big shop"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>7</b></span><p><strong>The Fish Shop</strong>. It opens small, and display tanks, tank walls and exotics tanks open up as you trade <span class="tag">New place</span></p></li>
-        <li class="lv"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>8</b></span><p><strong>180&nbsp;cm tank</strong> and a bigger shop</p></li>
+        <li class="lv big pond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>7</b></span><p><strong>The Ponds</strong>, starting with Aunt Marina's billabong <span class="tag">New place</span></p></li>
+        <li class="lv"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>8</b></span><p><strong>180&nbsp;cm tank</strong></p></li>
+        <li class="lv pond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>10</b></span><p><strong>The koi pond</strong>, where koi grow up and have babies</p></li>
+        <li class="lv pond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>12</b></span><p><strong>The frog bog</strong>, with frog hides and tadpoles</p></li>
+        <li class="lv pond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>14</b></span><p><strong>The lily pool</strong>: goldfish under the water lilies</p></li>
+        <li class="lv pond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>16</b></span><p><strong>The bathtub pond</strong>, in an old clawfoot bath</p></li>
         <li class="lv finale"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>20</b></span><p><strong>The Big Blue</strong> <span class="tag">Last new place</span></p></li>
         <li class="lv beyond"><span class="star"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><b><span class="sr-only">Level </span>21+</b></span><p><strong>And it keeps going.</strong> A new keeper rank every 10 levels, a reward chest every 5, and every level adds 1% to all your income.</p></li>
       </ol>
